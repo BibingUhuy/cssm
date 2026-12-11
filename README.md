@@ -2,7 +2,7 @@
 # CSSM - Minecraft Server Status Checker
 
 <p align="center">
-  <img src="assets/image/cssm.png" width="150" alt="CSSM Logo">
+  <img src="assets/image/navbar_logo_cssm_20001212034626.png" width="150" alt="CSSM Logo">
 </p>
 
 <h3 align="center">Minecraft Server Status Checker</h3>
